@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sistema de Registro de Marcas - Frontend
 
-## Getting Started
+Este es el frontend del sistema de registro de marcas, desarrollado con Next.js, TypeScript, Redux Toolkit y Ant Design.
 
-First, run the development server:
+## 🚀 Tecnologías Utilizadas
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Next.js 15** - Framework de React con App Router
+- **TypeScript** - Tipado estático
+- **Redux Toolkit** - Manejo de estado global
+- **Ant Design** - Biblioteca de componentes UI
+- **Axios** - Cliente HTTP para API calls
+
+## 📁 Estructura del Proyecto
+
+```
+src/
+├── app/                    # Next.js App Router
+│   ├── layout.tsx         # Layout principal
+│   ├── page.tsx           # Página de inicio
+│   ├── globals.css        # Estilos globales
+│   └── registros-marca/   # Páginas de registros
+│       ├── page.tsx       # Lista de registros
+│       └── crear/         # Formulario de creación
+│           └── page.tsx   
+├── components/            # Componentes reutilizables
+│   ├── layout/           # Componentes de layout
+│   ├── providers/        # Providers de contexto
+│   └── ui/              # Componentes UI básicos
+├── features/             # Redux slices por feature
+│   └── registros-marca/  
+├── services/             # Servicios API
+│   ├── api.ts           # Configuración Axios
+│   └── registroMarcaService.ts
+├── store/                # Configuración Redux
+├── types/                # Tipos TypeScript
+└── utils/                # Funciones utilitarias
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Instalación y Configuración
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Instalar dependencias:**
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Configurar variables de entorno:**
+   Crear archivo `.env.local`:
+   ```env
+   NEXT_PUBLIC_API_URL=http://127.0.0.1:8000/api
+   ```
 
-## Learn More
+3. **Ejecutar en desarrollo:**
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+4. **Construir para producción:**
+   ```bash
+   npm run build
+   npm start
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Características del Frontend
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### ✅ Funcionalidades Implementadas
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Dashboard principal** con estadísticas
+- **Lista de registros** con tabla paginada
+- **Formulario paso a paso** según mockups
+- **Operaciones CRUD** completas
+- **Estado global** con Redux Toolkit
+- **Comunicación con API** Django
+- **Diseño responsivo** con Ant Design
+- **Tipado completo** con TypeScript
